@@ -2,7 +2,7 @@
 
 # MapCraft field guide
 
-**[Download the Mac preview](https://github.com/fvalle1/map-craft/actions/runs/49512916271/artifacts/16866530100)** · Apple silicon · GitHub sign-in required
+**[Download the Mac preview](https://nightly.link/fvalle1/map-craft/actions/runs/49515653188/MapCraft-0.1.0-macOS-arm64-preview.zip)** · Apple silicon · No sign-in needed
 
 This preview has no Developer ID signature or Apple notarization. macOS may block it. [Installation guide](https://github.com/fvalle1/map-craft/wiki/Getting-Started)
 
