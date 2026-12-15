@@ -1,6 +1,10 @@
-![A trail winds above an alpine lake to a hut in the mountains.](https://raw.githubusercontent.com/fvalle1/map-craft/43d9a03620f925994bccf4ac3727466b17a6780d/docs/images/alpine-banner.jpg)
+[![Watch the MapCraft tour. A trail winds above an alpine lake to a mountain hut.](https://raw.githubusercontent.com/fvalle1/map-craft/43d9a03620f925994bccf4ac3727466b17a6780d/docs/images/alpine-banner.jpg)](https://raw.githubusercontent.com/wiki/fvalle1/map-craft/media/MapCraft-Intro.mp4)
 
 # MapCraft field guide
+
+**[▶ Watch the 35-second tour](https://raw.githubusercontent.com/wiki/fvalle1/map-craft/media/MapCraft-Intro.mp4)** · MP4 · 29 MB
+
+See how to plan a route offline, check the climb and send the trip to your GPS.
 
 **[Download the Mac preview](https://nightly.link/fvalle1/map-craft/actions/runs/49515653188/MapCraft-0.1.0-macOS-arm64-preview.zip)** · Apple silicon · No sign-in needed
 
