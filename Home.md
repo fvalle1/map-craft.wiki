@@ -1,1 +1,23 @@
-Welcome to the map-craft wiki!
+![A trail winds above an alpine lake to a hut in the mountains.](https://raw.githubusercontent.com/fvalle1/map-craft/43d9a03620f925994bccf4ac3727466b17a6780d/docs/images/alpine-banner.jpg)
+
+# MapCraft field guide
+
+**Where did you leave off?** Pick up an old trip or sketch a new one on your Mac.
+
+<img src="https://raw.githubusercontent.com/fvalle1/map-craft/43d9a03620f925994bccf4ac3727466b17a6780d/assets/icons/symbols/start.svg" width="22" alt=""> **[Getting started](https://github.com/fvalle1/map-craft/wiki/Getting-Started)**<br>
+Install the preview and draw a two-stop route without downloading a map.
+
+<img src="https://raw.githubusercontent.com/fvalle1/map-craft/43d9a03620f925994bccf4ac3727466b17a6780d/assets/icons/symbols/junction.svg" width="22" alt=""> **[Bring your BaseCamp library](https://github.com/fvalle1/map-craft/wiki/BaseCamp-Import)**<br>
+Preview your lists, see what carries over and find a favourite waypoint.
+
+<img src="https://raw.githubusercontent.com/fvalle1/map-craft/43d9a03620f925994bccf4ac3727466b17a6780d/assets/icons/symbols/summit.svg" width="22" alt=""> **[Plan a route offline](https://github.com/fvalle1/map-craft/wiki/Offline-Routing)**<br>
+Open a local map and choose which paths MapCraft follows on foot or by bike.
+
+<img src="https://raw.githubusercontent.com/fvalle1/map-craft/43d9a03620f925994bccf4ac3727466b17a6780d/assets/icons/symbols/end.svg" width="22" alt=""> **[Check the climb and send a GPX](https://github.com/fvalle1/map-craft/wiki/Tracks-and-GPS)**<br>
+Read the elevation profile, save a section and take it with you on a GPS.
+
+## ☕ Buy me a coffee
+
+If MapCraft helped you plan a trip, [buy me a coffee on PayPal](https://paypal.me/FilippoValle). Thanks for supporting MapCraft!
+
+[Desktop controls](https://github.com/fvalle1/map-craft/blob/68111f263a56a20eadb1f5d9d34edf30ae2d02ae/apps/mapcraft/README.md#controls) · [Roadmap](https://github.com/fvalle1/map-craft/blob/68111f263a56a20eadb1f5d9d34edf30ae2d02ae/ROADMAP.md) · [Build & contribute](https://github.com/fvalle1/map-craft/blob/68111f263a56a20eadb1f5d9d34edf30ae2d02ae/contributing.md) · [Artwork credits](https://github.com/fvalle1/map-craft/blob/68111f263a56a20eadb1f5d9d34edf30ae2d02ae/assets/ATTRIBUTION.md)
