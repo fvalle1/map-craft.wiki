@@ -1,3 +1,5 @@
+**[▶ Watch the 35-second tour with sound](https://fvalle.online/map-craft/)**
+
 <details open>
 <summary>MapCraft in 35 seconds · Silent preview · Collapse to hide</summary>
 
