@@ -2,6 +2,10 @@
 
 # MapCraft field guide
 
+**[Download the Mac preview](https://github.com/fvalle1/map-craft/actions/runs/49512916271/artifacts/16866530100)** · Apple silicon · GitHub sign-in required
+
+This preview has no Developer ID signature or Apple notarization. macOS may block it. [Installation guide](https://github.com/fvalle1/map-craft/wiki/Getting-Started)
+
 **Where did you leave off?** Pick up an old trip or sketch a new one on your Mac.
 
 <img src="https://raw.githubusercontent.com/fvalle1/map-craft/43d9a03620f925994bccf4ac3727466b17a6780d/assets/icons/symbols/start.svg" width="22" alt=""> **[Getting started](https://github.com/fvalle1/map-craft/wiki/Getting-Started)**<br>
